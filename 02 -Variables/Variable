@@ -1,0 +1,13 @@
+import java .io.*;
+import java .lang.*;
+
+public class Variable{
+public  static void main(String args[]){
+int age=22;
+String city="Amravati";
+String name= "Vedant";
+
+System.out.println("your name is"+name);
+System.out.println("your age is"+age);
+System.out.println("your city is"+city);
+}}
