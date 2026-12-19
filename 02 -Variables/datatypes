@@ -1,0 +1,17 @@
+import java.io.*;
+import java.lang.*;
+
+public class Datatypes
+{
+public static void main(String args[]){
+int age=22;
+String name="vedant";
+String city="amt";
+float per=81.11f;
+char grade='A';
+ System.out.println("your name "+name);
+ System.out.println("your age "+age);
+ System.out.println("your  city is"+city);
+ System.out.println("your percentage is"+per);
+
+}}
