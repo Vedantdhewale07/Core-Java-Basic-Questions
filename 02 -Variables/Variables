@@ -1,0 +1,11 @@
+import java .io.*;
+import java.lang.*;
+ public class Variables{
+
+public static void main(String args[]){
+
+int a=20;
+int b=20;
+int add=a+b;
+System.out.println("totalvalue is"+add);
+}}
