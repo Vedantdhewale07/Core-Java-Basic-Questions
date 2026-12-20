@@ -1,0 +1,11 @@
+//WAP to calculate the electricity of bill  of customer
+import java .io.*;
+import java.lang.*;
+public class Bill{
+public static void main(String args[]){
+double numbersofunits=15.8;
+double costofperunit=12.9;
+double bill=numbersofunits*costofperunit;
+System.out.println("total bill is"+bill);
+}}
+
