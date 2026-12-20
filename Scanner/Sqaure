@@ -1,15 +1,16 @@
-// Source code is decompiled from a .class file using FernFlower decompiler (from Intellij IDEA).
-import java.util.Scanner;
+//WAP to sqaure of input
+import java.io.*;
+import java.lang.*;
+import  java .util.Scanner;
 
-public class Sqaure {
-   public Sqaure() {
-   }
+public class Sqaure{
+public static void main(String args[])
+{
+Scanner sc=new Scanner(System.in);
 
-   public static void main(String[] var0) {
-      Scanner var1 = new Scanner(System.in);
-      System.out.println("enter the value");
-      int var2 = var1.nextInt();
-      int var3 = var2 * 2;
-      System.out.println("your square value is" + var3);
-   }
-}
+System.out.println("enter the value");
+int n =sc.nextInt();
+int s =n*2;
+
+System.out.println("your square value is"+s);
+}}
