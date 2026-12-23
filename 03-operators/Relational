@@ -1,0 +1,27 @@
+//WAP to relational operators
+import java.io.*;
+import java.lang.*;
+import java.util.Scanner;
+public class OperatorRelational{
+public static void main(String args[]){
+Scanner sc=new Scanner(System.in);
+System.out.println("enter first value");
+int a=sc.nextInt();
+System.out.println("enter  second value");
+int b=sc.nextInt();
+if(a>b)
+{
+System.out.println("first is greater");
+}
+else if(b>a)
+{
+System.out.println("second is greater");
+}
+if(a!=b)
+{
+System.out.println("both number is not equal");
+}
+else
+System.out.println("both are not equal ");
+}
+}}
