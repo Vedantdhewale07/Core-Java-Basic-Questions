@@ -1,0 +1,24 @@
+//WAP of logical operator
+import java.io.*;
+import java.lang.*;
+import java.util.Scanner;
+public class OperatorAnd{
+public static void main(String args[]){
+Scanner sc=new Scanner(System.in);
+System.out.println("enter your marks");
+int marks=sc.nextInt();
+System.out.println("Enter youra attendance");
+int attendance=sc.nextInt();
+
+if(marks>=35 && attendance>=75)
+{
+System.out.println("you are eligible for the exam");
+}
+else
+{
+System.out.println("you are  Not eligible for the exam");
+}
+}
+}
+
+
