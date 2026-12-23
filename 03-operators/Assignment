@@ -8,24 +8,29 @@ public class OperatorAssignment {
 
         Scanner sc = new Scanner(System.in);
 
-        System.out.println("Enter Value:");
+        System.out.println("Enter first Value:");
         int a = sc.nextInt();
 
-        System.out.println("Original Value: " + a);
+        System.out.println("Enter second Value:");
+        int b = sc.nextInt();
 
-        a += 5;
-        System.out.println("After Addition: " + a);
 
-        a -= 3;
+
+
+
+        a += b;
+        System.out.println("After Addition: "+a);
+
+        a -= b;
         System.out.println("After Subtraction: " + a);
 
-        a *= 2;
+        a *= b;
         System.out.println("After Multiplication: " + a);
 
-        a /= 4;
+        a /= b;
         System.out.println("After Division: " + a);
 
-        a %= 5;
+        a %= b;
         System.out.println("After Modulus: " + a);
 
     }
