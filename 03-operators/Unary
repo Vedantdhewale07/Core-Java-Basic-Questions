@@ -1,0 +1,18 @@
+//WAP of Unaery or increment,decrement operations
+import java.io.*;
+import java.lang.*;
+import java.util.Scanner;
+public class OperatorUnary{
+public static void main(String args[]){
+Scanner sc=new Scanner(System.in);
+System.out.println("Enter Value");
+int  a=sc.nextInt();
+System.out.println("Originqal value:"+a);
+System.out.println("pre-increment"+(++a));
+System.out.println("post-derement "+(a++));
+System.out.println("After post-decrement:"+a);
+System.out.println("pre decrement:"+(a--));
+System.out.println("post decrement:"+(--a));
+
+
+}}
