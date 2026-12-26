@@ -1,0 +1,23 @@
+// Source code is decompiled from a .class file using FernFlower decompiler (from Intellij IDEA).
+import java.util.Scanner;
+
+public class Conditionelseif {
+   public Conditionelseif() {
+   }
+
+   public static void main(String[] var0) {
+      Scanner var1 = new Scanner(System.in);
+      System.out.println("Enter your marks");
+      int var2 = var1.nextInt();
+      if (var2 >= 35) {
+         System.out.println("Student have pass");
+      } else if (var2 <= 50) {
+         System.out.println("Student have c grade");
+      } else if (var2 <= 99) {
+         System.out.println("Student have A grade");
+      } else {
+         System.out.println("Student Fail");
+      }
+
+   }
+}
