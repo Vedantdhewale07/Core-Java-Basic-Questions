@@ -1,0 +1,14 @@
+//WAP of Conditions statement 
+import java.io.*;
+import java .lang.*;
+import java.util.Scanner;
+public class Conditionif{
+public static void main (String args[]){
+Scanner sc=new Scanner(System.in);
+System.out.println("Enter your Age");
+int age=sc.nextInt();
+
+if(age>=18){
+System.out.println("voter is eligible");
+}
+}}
